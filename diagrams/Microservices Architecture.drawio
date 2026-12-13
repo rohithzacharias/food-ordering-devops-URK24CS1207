@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-1" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="WIyWlLk6GJQsqaUBKTNV-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;strong&gt;Customer / Mobile App&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="490" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;strong&gt;API Gateway&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="70" width="490" x="160" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-12" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;User Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Accounts&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="160" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Restaurant Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Restaurants&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="410" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-4" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Menu Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Food items&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="160" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Cart Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cart&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="412" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Order Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Orders&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="160" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-12" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Payment Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Payments&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="410" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-13" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Delivery Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Delivery&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="160" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-14" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="&lt;p&gt;&lt;strong&gt;Notification Service&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Alerts&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="235" x="412" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="1mJR5BMH-raGurEqFEsQ-15" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Connect gateway to all eight services" vertex="1">
+          <mxGeometry height="50" width="235" x="287.5" y="278" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
