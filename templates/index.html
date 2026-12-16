@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Home | RescueBite{% endblock %}
+{% block content %}
+<section class="hero">
+<h1>Good food. Less waste.</h1>
+<p>Discover affordable surplus meals from local restaurants.</p>
+<a class="button" href="{{ url_for('menu') }}">Browse the menu</a>
+</section>
+<p>This is a student demo. Orders do not involve real payments or deliveries.</p>
+{% endblock %}

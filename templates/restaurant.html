@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %}Restaurant | RescueBite{% endblock %}
+{% block content %}
+<h1>Restaurant page</h1>
+<section class="card">
+    <h2>Share food, reduce waste</h2>
+    <p>Our sample partners are Green Kitchen and Fresh Bites.</p>
+    <p>This placeholder will later let restaurant owners manage surplus food listings and orders.</p>
+    <a href="{{ url_for('menu') }}">View sample listings</a>
+</section>
+{% endblock %}

@@ -1,59 +1,54 @@
+# RescueBite - Surplus Food Ordering
 
-# RescueBite – Surplus Food Ordering and Delivery Platform
+A simple student project built with Flask, HTML, CSS, and SQLite. Register, log in, browse sample meals, manage a cart, and place demo orders.
 
-## About the Project
+## Run locally
 
-RescueBite is a food delivery application designed to reduce food wastage by allowing restaurants to list their surplus food items at discounted prices. Customers can purchase affordable meals while restaurants reduce unnecessary food wastage.
+From the project folder in PowerShell:
 
-## Problem Statement
+```powershell
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe app.py
+```
 
-Restaurants often have unsold food at the end of the day, resulting in food wastage and financial losses. RescueBite provides a platform where restaurants can sell their surplus food at discounted prices, allowing customers to purchase affordable meals while helping reduce food wastage.
+Open http://127.0.0.1:5000 and register an account. SQLite tables are created automatically in `instance/food_ordering.db`. Accounts and orders persist; the cart uses the browser session.
 
-## Target Users
+Optionally set the `SECRET_KEY` environment variable to a long random value to preserve sessions across restarts. Otherwise a new key is generated at startup.
 
-- **Customer:** Browses discounted food items and places orders.
-- **Restaurant:** Lists surplus food items and manages orders.
-- **Delivery Partner:** Collects and delivers customer orders.
-- **Administrator:** Manages users, restaurants, food listings, and orders.
-
-## Key Features
-
-1. User Registration and Login
-2. Restaurant Management
-3. Surplus Food Listing
-4. Discounted Pricing
-5. Food Browsing and Search
-6. Order Placement and Payment
-7. Order and Delivery Tracking
-8. Admin Dashboard
-
-## Technology Stack
-
-| Layer | Technology |
-|---|---|
-| Frontend | React.js |
-| Backend | Node.js and Express.js |
-| Database | MongoDB |
-
-## Project Structure
+## Project structure
 
 ```text
 food-ordering-devops-URK24CS1207/
-│
-├── documentation/
-│   └── problem-statement.md
-│
-├── diagrams/
-│
-└── README.md
+|-- app.py
+|-- requirements.txt
+|-- README.md
+|-- .gitignore
+|-- templates/
+|   |-- base.html
+|   |-- index.html
+|   |-- register.html
+|   |-- login.html
+|   |-- menu.html
+|   |-- cart.html
+|   |-- orders.html
+|   |-- restaurant.html
+|   `-- admin.html
+`-- static/
+    `-- style.css
 ```
 
-## Project Objective
+Generated folders (`venv/`, `instance/`, and `__pycache__/`) are ignored by Git. Existing documentation and diagrams are retained.
 
-To reduce food wastage, support restaurants in selling surplus food, and provide customers with affordable meals through a convenient food delivery platform.
+## Demo scope
 
-## DevOps Workflow
+- Passwords are hashed and forms include CSRF protection.
+- Customers can view only their own orders.
+- The sample menu uses fixed whole-rupee prices in `app.py`.
+- Restaurant and admin pages are informational placeholders. Management features and role-based access are future work.
+- No real payments, deliveries, inventory tracking, or order status updates are implemented.
+- The built-in server is for local development.
 
-The following diagram illustrates the DevOps lifecycle of the RescueBite application, from source code development to production deployment.
+## DevOps workflow
 
 ![RescueBite DevOps Workflow](diagrams/devops-workflow.png)
